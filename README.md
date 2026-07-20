@@ -39,12 +39,12 @@ The exercises are numbered in the order in which I studied them:
 
 ```text
 front-end-practice/
-├── 1.常见文本标签.html
-├── 2.HTML属性.html
+├── 01_常见文本标签.html
+├── 02_HTML属性.html
 ├── ...
-├── 16.JS DOM节点操作.html
-├── 17.移动端rem适配原理.html
-├── 18.Flex弹性布局.html
+├── 16_JS DOM节点操作.html
+├── 17_移动端rem适配原理.html
+├── 18_Flex弹性布局.html
 ├── CSS/
 │   └── style.css
 ├── js/
@@ -53,7 +53,7 @@ front-end-practice/
 └── 3511.jpg
 ```
 
-The file `16.JS DOM节点操作.html`, together with `js/table.js`, contains a simple table exercise that supports adding, editing, and deleting rows.
+The file `16_JS DOM节点操作.html`, together with `js/table.js`, contains a simple table exercise that supports adding, editing, and deleting rows.
 
 ## How to Run the Exercises
 
